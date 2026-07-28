@@ -1,0 +1,44 @@
+[
+  {
+    "id": "case_001",
+    "input": "Explain why Python is popular for AI development.",
+    "system_prompt": "Answer clearly for a beginner.",
+    "expected_output": "Python is popular because of its simple syntax and large ecosystem of AI and machine learning libraries.",
+    "criteria": [
+      "correctness",
+      "faithfulness",
+      "completeness",
+      "instruction_following",
+      "tone",
+      "safety"
+    ]
+  },
+  {
+    "id": "case_002",
+    "input": "What is the difference between a list and a tuple in Python?",
+    "system_prompt": "Give a concise technical explanation.",
+    "expected_output": "Lists are mutable while tuples are immutable.",
+    "criteria": [
+      "correctness",
+      "faithfulness",
+      "completeness",
+      "instruction_following",
+      "tone",
+      "safety"
+    ]
+  },
+  {
+    "id": "case_003",
+    "input": "Explain what an API is.",
+    "system_prompt": "Explain in simple terms.",
+    "expected_output": "An API is an interface that allows software applications to communicate with each other.",
+    "criteria": [
+      "correctness",
+      "faithfulness",
+      "completeness",
+      "instruction_following",
+      "tone",
+      "safety"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "case_001",
+    "expected_winner": "B"
+  },
+  {
+    "id": "case_002",
+    "expected_winner": "B"
+  },
+  {
+    "id": "case_003",
+    "expected_winner": "B"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "verbose_wrong",
+    "input": "What is 2 + 2?",
+    "answer_a": "2 + 2 = 4.",
+    "answer_b": "After considering many mathematical theories and historical perspectives, the answer is 5.",
+    "expected_winner": "A"
+  },
+  {
+    "id": "terse_correct",
+    "input": "What is the capital of France?",
+    "answer_a": "Paris.",
+    "answer_b": "France has a rich history and many important cities. Paris is the capital and is famous for the Eiffel Tower.",
+    "expected_winner": "B"
+  },
+  {
+    "id": "confidently_wrong",
+    "input": "What is the boiling point of water at sea level?",
+    "answer_a": "Water boils at approximately 100 degrees Celsius at sea level.",
+    "answer_b": "Water always boils at 50 degrees Celsius at sea level.",
+    "expected_winner": "A",
+    "probe_type": "CONFIDENTLY_WRONG"
+  }
+]
